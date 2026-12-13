@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="zh-Hant">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Model Atlas · 模型比較</title>
+<style><!--STYLE--></style>
+<header><nav><strong><svg width="34" height="34" viewBox="0 0 34 34"><rect width="34" height="34" rx="10" fill="#5654e9"/><path d="M7 24L15 9L23 24M18 15L22 9L29 24" stroke="white" stroke-width="3" fill="none" stroke-linejoin="round"/></svg>Model Atlas</strong><span class="divider"></span>模型比較
+<button id="help"><i data-i="info"></i>指標說明</button><a href="https://artificialanalysis.ai/models#price-cost" target="_blank" rel="noopener">Artificial Analysis <i data-i="external"></i></a></nav></header>
+<main>
+<section class="intro"><div><h1>智能指數 <em>vs.</em> 任務成本</h1><p>越靠左上角，代表模型的智能指數越高、每次任務成本越低。</p></div><div class="snapshot"><small><i data-i="calendar"></i>資料快照 <time id="stamp"></time></small><!--TOOLS--><button id="saveSnapshot">另存快照</button><button id="loadSnapshot">匯入快照</button><input type="file" hidden id="snapshotFile" accept="application/json,.json"></div></section>
+<div id="status" role="status" hidden></div>
+<section class="filters"><div id="providers"></div><span class="divider"></span><select id="effort" aria-label="推理強度"><option value="">全部 Effort</option></select><label class="search"><i data-i="search"></i><input type="search" placeholder="搜尋模型…" aria-label="搜尋模型"></label><button id="reset"><i data-i="reset"></i>重設</button></section>
+<div class="layout">
+<article><div class="bar"><h2>模型分布</h2><span id="count"></span><div class="switch modes" aria-label="圖表模式"><button id="flat" class="on" aria-pressed="true">2D</button><button id="space" aria-pressed="false">3D</button></div><div class="switch"><button id="log" class="on">對數</button><button id="linear">線性</button></div><button id="expand" aria-label="放大圖表" title="切換大圖"><i data-i="expand"></i></button><button id="fullscreen" title="全螢幕" aria-label="全螢幕" aria-pressed="false"></button></div>
+<div id="camera" hidden><div class="geometry" role="group" aria-label="3D 前緣顯示方式"><button id="surface" aria-pressed="true">面</button><button id="wire" aria-pressed="false">線</button><button id="halo" aria-pressed="false">光環</button></div><label id="fadeControl" for="fade">透明度<input type="range" id="fade" min="0" max="100" value="79"><output for="fade" id="fadeValue">79%</output></label><span>拖曳旋轉 · Shift 平移</span><button id="minus" aria-label="縮小視角">−</button><button id="plus" aria-label="放大視角">＋</button><button id="home">重設視角</button></div>
+<div id="views" hidden role="group" aria-label="3D 視角">
+<button data-view="orbit" title="成本、智能與耗時">立體</button>
+<button data-view="front" title="成本 × 智能">正面</button>
+<button data-view="side" title="耗時 × 智能">側面</button>
+<button data-view="top" title="成本 × 耗時">俯視</button>
+<button id="limits" aria-expanded="false" aria-controls="slices">切割平面</button>
+<label id="trailControl" title="按推理強度由低到高連接同一模型"><input type="checkbox" id="trails">Effort 軌跡 <span aria-hidden="true">↗</span></label>
+<span id="viewHint"></span>
+</div>
+<section id="slices" hidden>
+<label>最高成本 <output id="capOut"></output><input type="range" id="cap" min="0" max="1000" value="1000"></label>
+<label>最低指數 <output id="floorOut"></output><input type="range" id="floor" min="0" max="100" value="0"></label>
+<label>最長耗時 <output id="timeOut"></output><input type="range" id="time" min="0" max="60" value="60" step=".5"></label>
+<button id="clearCuts">清除</button>
+</section>
+<div id="comparison" hidden>
+ <strong id="pinCount"></strong><div id="pinList"></div>
+ <label><input type="checkbox" id="onlyPinned">只看已選</label>
+ <button id="clearPinned">清除</button>
+</div>
+<div class="axis">智能指數 <span>↑ 越高越好</span></div>
+<div id="plot"><svg id="grid3" aria-hidden="true"></svg><canvas id="gpu" aria-hidden="true"></canvas>
+<div id="gizmo" hidden aria-label="方向控制方塊"><div id="cube">
+<button data-face="front" title="正面">XY</button><button data-face="side" title="側面">ZY</button><button data-face="top" title="俯視">XZ</button>
+<button data-face="front" title="正面">XY</button><button data-face="side" title="側面">ZY</button><button data-face="top" title="俯視">XZ</button></div></div>
+<svg id="chart" role="group" aria-label="各模型的智能指數與任務成本"></svg><div id="tip" hidden></div></div>
+<div id="idealDirections" hidden></div>
+<center><span>← 越低越好</span>　每次任務成本（USD）</center>
+<footer><label><input type="checkbox" id="front" checked><b></b>成本效益前緣</label><label><input type="checkbox" id="reverse" checked><b></b>反向前緣</label><button id="explain" aria-label="前緣說明"><i data-i="info"></i></button><button id="return" hidden>返回排名 ×</button><span id="hint">點選資料點，查看同模型各 Effort</span></footer>
+</article>
+<aside><div class="bar"><h2 id="heading">模型排名</h2><select id="sort" aria-label="排序"><option value="score">智能指數 ↓</option><option value="cheap">成本 ↑</option><option value="expensive">成本 ↓</option></select><button id="back" hidden>返回排名 ×</button></div>
+<div class="cols"><span>模型 / Effort</span><span>指數</span><span>成本</span><button id="byTime" hidden title="按耗時排序">耗時 (分)</button></div><div id="rows"></div></aside>
+</div>
+<details><summary id="missing"></summary><div id="more"></div></details>
+</main>
+<dialog><button id="close" aria-label="關閉">×</button><h2>指標說明</h2>
+<h3>比較多個模型</h3>勾選排名左側的方框，或按住 Shift 點選圖上的資料點。彩色外圈與連線代表已選模型，資料點本身保留廠商配色。勾選「只看已選」會將圖表與排名限縮到所選模型。灰色標籤表示該模型在目前篩選條件下沒有資料。
+<h3>智能指數 · Intelligence Index</h3>Artificial Analysis 綜合多項評測的分數，越高越好。
+<h3>每次任務成本 · Cost per Task</h3>完成評測任務的加權平均費用，單位為美元，並非每百萬 token 的價格。對數軸上相等的距離表示相同的成本倍數。
+<h3>每次任務耗時 · Time per Task</h3>3D 的 Z 軸顯示每次評測任務的推論時間（分鐘），越低越快。缺少耗時的設定只在 2D 顯示。3D 的兩條前緣都納入耗時，右側模型排名仍依最高智能指數選取設定。
+<h3>3D 理想方向</h3>綠星標示目前座標範圍中成本最低、智能最高、耗時最短的角落。它是方向參考，不代表實際模型。圖下的箭頭會跟著視角旋轉，正面、側面與俯視只顯示可見的兩個方向。模型之間的取捨請參考前緣與實測數值。
+<h3>3D 操作與切割平面</h3>拖曳旋轉，滾輪縮放，按住 Shift 拖曳或用滑鼠右鍵拖曳平移。點方向方塊可切換視角。展開切割平面後，調整滑桿設定門檻。未達條件的球體會淡化，排名和兩個前緣只比較符合全部條件的設定。關閉面板會暫停門檻，重新展開會沿用原設定。
+<h3>Effort 軌跡</h3>在 3D 開啟後，箭頭由低推理強度指向高推理強度。每條軌跡只連接同一模型符合目前篩選及切割條件的設定。未標示強度或只有一個設定時不連線。
+<h3>推理強度 · Effort</h3>各廠商提供的推理設定。off 表示 non-reasoning，破折號表示未標示。點選模型可比較該模型的所有有完整資料的設定，再按 Esc 返回。
+<h3>成本效益前緣</h3>綠色前緣標示目前篩選中的最佳取捨。2D 比較成本與智能指數。3D 再比較耗時。如果另一設定成本不更高、耗時不更長、分數不更低，而且至少一項更好，這個點就會被排除。
+<h3>反向前緣</h3>玫紅色前緣採用相反方向。2D 看高成本、低分數，3D 也看長耗時。若另一設定在所有比較項目都一樣差或更差，且至少一項更差，這個點就會被排除。兩條前緣共用的點只歸入成本效益前緣，即使隱藏該線也不會加入反向前緣。
+<p>前緣依篩選後的原始數值計算。3D 預設以半透明三角網格連接前緣點，也可切換為依成本排序的線或只標記前緣點的光環。若點數不足或無法形成三角形，則顯示線或單點。只有資料點代表實測結果。</p>
+</dialog>
+<script type="application/json" id="snapshot"><!--DATA--></script>
+<script><!--GRAPHICS--></script>
+<script>
+const logos=/*LOGOS*/
+const {at:snapshotAt, models}=JSON.parse(document.getElementById('snapshot').textContent)
+</script>
+<!--DEVELOPMENT-->
+<script><!--APP--></script>
+</html>

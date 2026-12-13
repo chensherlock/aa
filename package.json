@@ -1,0 +1,17 @@
+{
+  "name": "model-atlas",
+  "private": true,
+  "scripts": {
+    "dev": "node scripts/dev.cjs --open",
+    "build": "node scripts/build.cjs",
+    "export": "node scripts/build.cjs --dated",
+    "test": "node scripts/test.cjs"
+  },
+  "dependencies": {
+    "playwright-core": "1.66.0",
+    "three": "0.187.0"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2"
+  }
+}

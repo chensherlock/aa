@@ -1,0 +1,2507 @@
+{
+  "at": "2026-12-13T09:38:57.759Z",
+  "models": [
+    {
+      "name": "Gemini 3.5 Flash (high)",
+      "model": "Gemini 3.5 Flash",
+      "provider": "Google",
+      "effort": "high",
+      "seconds": null,
+      "score": null,
+      "cost": null
+    },
+    {
+      "name": "GPT-6 Sol (low)",
+      "model": "GPT-6 Sol",
+      "provider": "OpenAI",
+      "effort": "low",
+      "seconds": null,
+      "score": null,
+      "cost": null
+    },
+    {
+      "name": "GPT-5.2 Codex (xhigh)",
+      "model": "GPT-5.2 Codex",
+      "provider": "OpenAI",
+      "effort": "xhigh",
+      "seconds": null,
+      "score": null,
+      "cost": null
+    },
+    {
+      "name": "Gemma 4 12B (non-reasoning)",
+      "model": "Gemma 4 12B",
+      "provider": "Google",
+      "effort": "off",
+      "seconds": null,
+      "score": null,
+      "cost": null
+    },
+    {
+      "name": "Gemini 3.5 Flash (minimal)",
+      "model": "Gemini 3.5 Flash",
+      "provider": "Google",
+      "effort": "minimal",
+      "seconds": null,
+      "score": null,
+      "cost": null
+    },
+    {
+      "name": "Claude 3.5 Haiku",
+      "model": "Claude 3.5 Haiku",
+      "provider": "Anthropic",
+      "effort": "—",
+      "seconds": null,
+      "score": null,
+      "cost": null
+    },
+    {
+      "name": "GPT-3.5 Turbo",
+      "model": "GPT-3.5 Turbo",
+      "provider": "OpenAI",
+      "effort": "—",
+      "seconds": null,
+      "score": null,
+      "cost": null
+    },
+    {
+      "name": "Gemini 2.0 Flash Thinking exp. (Jan)",
+      "model": "Gemini 2.0 Flash Thinking Experimental (Jan '25)",
+      "provider": "Google",
+      "effort": "—",
+      "seconds": null,
+      "score": null,
+      "cost": null
+    },
+    {
+      "name": "Claude Sonnet 5.5 (medium)",
+      "model": "Claude Sonnet 5.5",
+      "provider": "Anthropic",
+      "effort": "medium",
+      "seconds": 220.4541572117833,
+      "score": 30.8700572653482,
+      "cost": 0.7806560352024481
+    },
+    {
+      "name": "Gemma 3 270M",
+      "model": "Gemma 3 270M",
+      "provider": "Google",
+      "effort": "—",
+      "seconds": null,
+      "score": null,
+      "cost": null
+    },
+    {
+      "name": "GPT-5.1 Codex (high)",
+      "model": "GPT-5.1 Codex",
+      "provider": "OpenAI",
+      "effort": "high",
+      "seconds": null,
+      "score": null,
+      "cost": null
+    },
+    {
+      "name": "GPT-5.6 Luna (low)",
+      "model": "GPT-5.6 Luna",
+      "provider": "OpenAI",
+      "effort": "low",
+      "seconds": null,
+      "score": null,
+      "cost": null
+    },
+    {
+      "name": "Claude Fable 5.1 (low)",
+      "model": "Claude Fable 5.1",
+      "provider": "Anthropic",
+      "effort": "low",
+      "seconds": 442.9827166862449,
+      "score": 38.683648810734,
+      "cost": 4.471135894646431
+    },
+    {
+      "name": "GPT-5 nano (minimal)",
+      "model": "GPT-5 nano",
+      "provider": "OpenAI",
+      "effort": "minimal",
+      "seconds": null,
+      "score": null,
+      "cost": null
+    },
+    {
+      "name": "Gemini 2.5 Pro (May)",
+      "model": "Gemini 2.5 Pro Preview (May' 25)",
+      "provider": "Google",
+      "effort": "—",
+      "seconds": null,
+      "score": null,
+      "cost": null
+    },
+    {
+      "name": "o3-mini (high)",
+      "model": "o3-mini",
+      "provider": "OpenAI",
+      "effort": "high",
+      "seconds": null,
+      "score": null,
+      "cost": null
+    },
+    {
+      "name": "o1-preview",
+      "model": "o1-preview",
+      "provider": "OpenAI",
+      "effort": "—",
+      "seconds": null,
+      "score": null,
+      "cost": null
+    },
+    {
+      "name": "GPT-5.6 Sol (low)",
+      "model": "GPT-5.6 Sol",
+      "provider": "OpenAI",
+      "effort": "low",
+      "seconds": null,
+      "score": null,
+      "cost": null
+    },
+    {
+      "name": "GPT-6.1 Sol (xhigh)",
+      "model": "GPT-6.1 Sol",
+      "provider": "OpenAI",
+      "effort": "xhigh",
+      "seconds": 722.7785010106311,
+      "score": 52.407714202786,
+      "cost": 0.8517274043686609
+    },
+    {
+      "name": "Gemini 3.5 Flash-Lite",
+      "model": "Gemini 3.5 Flash-Lite",
+      "provider": "Google",
+      "effort": "high",
+      "seconds": 92.60952752024883,
+      "score": 11.6563462044212,
+      "cost": 0.6929018557975878
+    },
+    {
+      "name": "Gemini 4 Neon (low)",
+      "model": "Gemini 4 Neon",
+      "provider": "Google",
+      "effort": "low",
+      "seconds": 182.3236375730454,
+      "score": 44.0831506204565,
+      "cost": 0.8818959310856311
+    },
+    {
+      "name": "Claude 3.5 Sonnet (Oct)",
+      "model": "Claude 3.5 Sonnet (Oct '24)",
+      "provider": "Anthropic",
+      "effort": "—",
+      "seconds": null,
+      "score": null,
+      "cost": null
+    },
+    {
+      "name": "Claude Fable 5.2 (medium)",
+      "model": "Claude Fable 5.2",
+      "provider": "Anthropic",
+      "effort": "medium",
+      "seconds": 402.95062194099216,
+      "score": 56.3220356596468,
+      "cost": 3.8026050641787634
+    },
+    {
+      "name": "GPT-6.3 Astra (low)",
+      "model": "GPT-6.3 Astra",
+      "provider": "OpenAI",
+      "effort": "low",
+      "seconds": 57.30510183403843,
+      "score": 43.2449427404596,
+      "cost": 0.3853994194389304
+    },
+    {
+      "name": "GPT-6.1 Terra (non-reasoning)",
+      "model": "GPT-6.1 Terra",
+      "provider": "OpenAI",
+      "effort": "off",
+      "seconds": 157.75010370094026,
+      "score": 30.465393816852,
+      "cost": 0.22589585897456366
+    },
+    {
+      "name": "Gemini 4 Carbon (medium)",
+      "model": "Gemini 4 Carbon",
+      "provider": "Google",
+      "effort": "medium",
+      "seconds": 1277.7533294308519,
+      "score": 58.3597925032889,
+      "cost": 6.585776867225546
+    },
+    {
+      "name": "Claude Opus 5 (xhigh)",
+      "model": "Claude Opus 5",
+      "provider": "Anthropic",
+      "effort": "xhigh",
+      "seconds": null,
+      "score": null,
+      "cost": null
+    },
+    {
+      "name": "Claude 3.7 Sonnet",
+      "model": "Claude 3.7 Sonnet",
+      "provider": "Anthropic",
+      "effort": "—",
+      "seconds": null,
+      "score": null,
+      "cost": null
+    },
+    {
+      "name": "Claude Sonnet 5 (low)",
+      "model": "Claude Sonnet 5",
+      "provider": "Anthropic",
+      "effort": "low",
+      "seconds": null,
+      "score": null,
+      "cost": null
+    },
+    {
+      "name": "gpt-oss-20b (low)",
+      "model": "gpt-oss-20b",
+      "provider": "OpenAI",
+      "effort": "low",
+      "seconds": null,
+      "score": null,
+      "cost": null
+    },
+    {
+      "name": "o3",
+      "model": "o3",
+      "provider": "OpenAI",
+      "effort": "—",
+      "seconds": null,
+      "score": null,
+      "cost": null
+    },
+    {
+      "name": "Gemini 1.5 Pro (May)",
+      "model": "Gemini 1.5 Pro (May '24)",
+      "provider": "Google",
+      "effort": "—",
+      "seconds": null,
+      "score": null,
+      "cost": null
+    },
+    {
+      "name": "GPT-6 Luna (xhigh)",
+      "model": "GPT-6 Luna",
+      "provider": "OpenAI",
+      "effort": "xhigh",
+      "seconds": 302.1082034086781,
+      "score": 23.4508728089378,
+      "cost": 0.13504468508470946
+    },
+    {
+      "name": "GPT-6.3 Astra (max)",
+      "model": "GPT-6.3 Astra",
+      "provider": "OpenAI",
+      "effort": "max",
+      "seconds": 774.953300545508,
+      "score": 64.0301395661311,
+      "cost": 6.130935592778814
+    },
+    {
+      "name": "Gemini 2.5 Flash-Lite (non-reasoning)",
+      "model": "Gemini 2.5 Flash-Lite",
+      "provider": "Google",
+      "effort": "off",
+      "seconds": null,
+      "score": null,
+      "cost": null
+    },
+    {
+      "name": "GPT-5.5 (xhigh)",
+      "model": "GPT-5.5",
+      "provider": "OpenAI",
+      "effort": "xhigh",
+      "seconds": null,
+      "score": null,
+      "cost": null
+    },
+    {
+      "name": "GPT-6 Astra (xhigh)",
+      "model": "GPT-6 Astra",
+      "provider": "OpenAI",
+      "effort": "xhigh",
+      "seconds": 592.6520780637999,
+      "score": 55.3562519074731,
+      "cost": 3.9127718562014864
+    },
+    {
+      "name": "Claude 3 Haiku",
+      "model": "Claude 3 Haiku",
+      "provider": "Anthropic",
+      "effort": "—",
+      "seconds": null,
+      "score": null,
+      "cost": null
+    },
+    {
+      "name": "Claude Haiku 5.5 (high)",
+      "model": "Claude Haiku 5.5",
+      "provider": "Anthropic",
+      "effort": "high",
+      "seconds": 389.5120418825869,
+      "score": 29.9753255687531,
+      "cost": 0.6613188775219064
+    },
+    {
+      "name": "Claude Opus 5 (low)",
+      "model": "Claude Opus 5",
+      "provider": "Anthropic",
+      "effort": "low",
+      "seconds": null,
+      "score": null,
+      "cost": null
+    },
+    {
+      "name": "Gemini 2.5 Flash",
+      "model": "Gemini 2.5 Flash",
+      "provider": "Google",
+      "effort": "—",
+      "seconds": null,
+      "score": null,
+      "cost": null
+    },
+    {
+      "name": "Gemma 3 4B",
+      "model": "Gemma 3 4B Instruct",
+      "provider": "Google",
+      "effort": "—",
+      "seconds": null,
+      "score": null,
+      "cost": null
+    },
+    {
+      "name": "Claude Sonnet 5 (max)",
+      "model": "Claude Sonnet 5",
+      "provider": "Anthropic",
+      "effort": "max",
+      "seconds": null,
+      "score": null,
+      "cost": null
+    },
+    {
+      "name": "GPT-6.3 Astra (xhigh)",
+      "model": "GPT-6.3 Astra",
+      "provider": "OpenAI",
+      "effort": "xhigh",
+      "seconds": 342.7845082243947,
+      "score": 62.1655488842943,
+      "cost": 2.737131988448035
+    },
+    {
+      "name": "Claude Opus 4.5",
+      "model": "Claude Opus 4.5",
+      "provider": "Anthropic",
+      "effort": "—",
+      "seconds": null,
+      "score": null,
+      "cost": null
+    },
+    {
+      "name": "Claude Sonnet 5.5 (high)",
+      "model": "Claude Sonnet 5.5",
+      "provider": "Anthropic",
+      "effort": "high",
+      "seconds": 417.3815378834001,
+      "score": 41.4835446931087,
+      "cost": 1.6361294399784785
+    },
+    {
+      "name": "GPT-5.6 Terra (medium)",
+      "model": "GPT-5.6 Terra",
+      "provider": "OpenAI",
+      "effort": "medium",
+      "seconds": null,
+      "score": null,
+      "cost": null
+    },
+    {
+      "name": "Gemini 2.5 Pro",
+      "model": "Gemini 2.5 Pro",
+      "provider": "Google",
+      "effort": "—",
+      "seconds": null,
+      "score": null,
+      "cost": null
+    },
+    {
+      "name": "GPT-6.2 Sol (xhigh)",
+      "model": "GPT-6.2 Sol",
+      "provider": "OpenAI",
+      "effort": "xhigh",
+      "seconds": 396.36960960423073,
+      "score": 55.6340966236337,
+      "cost": 0.6479676730055945
+    },
+    {
+      "name": "GPT-5 mini (high)",
+      "model": "GPT-5 mini",
+      "provider": "OpenAI",
+      "effort": "high",
+      "seconds": null,
+      "score": null,
+      "cost": null
+    },
+    {
+      "name": "Gemini 1.5 Pro (Sep)",
+      "model": "Gemini 1.5 Pro (Sep '24)",
+      "provider": "Google",
+      "effort": "—",
+      "seconds": null,
+      "score": null,
+      "cost": null
+    },
+    {
+      "name": "Gemini 1.0 Ultra",
+      "model": "Gemini 1.0 Ultra",
+      "provider": "Google",
+      "effort": "—",
+      "seconds": null,
+      "score": null,
+      "cost": null
+    },
+    {
+      "name": "Gemini 4 Neon (medium)",
+      "model": "Gemini 4 Neon",
+      "provider": "Google",
+      "effort": "medium",
+      "seconds": 398.7835394219845,
+      "score": 54.91279955124,
+      "cost": 1.9045555241044152
+    },
+    {
+      "name": "Gemma 3 27B",
+      "model": "Gemma 3 27B Instruct",
+      "provider": "Google",
+      "effort": "—",
+      "seconds": null,
+      "score": null,
+      "cost": null
+    },
+    {
+      "name": "o3-mini",
+      "model": "o3-mini",
+      "provider": "OpenAI",
+      "effort": "—",
+      "seconds": null,
+      "score": null,
+      "cost": null
+    },
+    {
+      "name": "Claude Sonnet 4.6 (non-reasoning, high)",
+      "model": "Claude Sonnet 4.6",
+      "provider": "Anthropic",
+      "effort": "off",
+      "seconds": null,
+      "score": null,
+      "cost": null
+    },
+    {
+      "name": "Gemma 3 12B",
+      "model": "Gemma 3 12B Instruct",
+      "provider": "Google",
+      "effort": "—",
+      "seconds": null,
+      "score": null,
+      "cost": null
+    },
+    {
+      "name": "GPT-6 Astra (max)",
+      "model": "GPT-6 Astra",
+      "provider": "OpenAI",
+      "effort": "max",
+      "seconds": 1096.479308424109,
+      "score": 56.8538559596797,
+      "cost": 7.0941968466716965
+    },
+    {
+      "name": "Claude Opus 5.5 (max)",
+      "model": "Claude Opus 5.5",
+      "provider": "Anthropic",
+      "effort": "max",
+      "seconds": 1492.7898236777232,
+      "score": 59.1249717392035,
+      "cost": 10.036409719512749
+    },
+    {
+      "name": "Claude Opus 4.7 (non-reasoning, high)",
+      "model": "Claude Opus 4.7",
+      "provider": "Anthropic",
+      "effort": "high",
+      "seconds": null,
+      "score": null,
+      "cost": null
+    },
+    {
+      "name": "GPT-6 Luna (medium)",
+      "model": "GPT-6 Luna",
+      "provider": "OpenAI",
+      "effort": "medium",
+      "seconds": 148.48010943976965,
+      "score": 18.4542156192416,
+      "cost": 0.04587822293141405
+    },
+    {
+      "name": "gpt-oss-20b (high)",
+      "model": "gpt-oss-20b",
+      "provider": "OpenAI",
+      "effort": "high",
+      "seconds": null,
+      "score": null,
+      "cost": null
+    },
+    {
+      "name": "GPT-5.4 mini (medium)",
+      "model": "GPT-5.4 mini",
+      "provider": "OpenAI",
+      "effort": "medium",
+      "seconds": null,
+      "score": null,
+      "cost": null
+    },
+    {
+      "name": "GPT-4.1",
+      "model": "GPT-4.1",
+      "provider": "OpenAI",
+      "effort": "—",
+      "seconds": null,
+      "score": null,
+      "cost": null
+    },
+    {
+      "name": "Claude Fable 5.1 (medium)",
+      "model": "Claude Fable 5.1",
+      "provider": "Anthropic",
+      "effort": "medium",
+      "seconds": 579.1166215091304,
+      "score": 43.222102878789,
+      "cost": 5.564264690221474
+    },
+    {
+      "name": "GPT-6.1 Sol (high)",
+      "model": "GPT-6.1 Sol",
+      "provider": "OpenAI",
+      "effort": "high",
+      "seconds": 509.010273319137,
+      "score": 50.2786181431485,
+      "cost": 0.6408015452555449
+    },
+    {
+      "name": "Gemini 2.0 Flash-Lite (Preview)",
+      "model": "Gemini 2.0 Flash-Lite (Preview)",
+      "provider": "Google",
+      "effort": "—",
+      "seconds": null,
+      "score": null,
+      "cost": null
+    },
+    {
+      "name": "Claude Fable 5.1 (max)",
+      "model": "Claude Fable 5.1",
+      "provider": "Anthropic",
+      "effort": "max",
+      "seconds": 1440.6558973756532,
+      "score": 49.2782199915657,
+      "cost": 12.993997201178466
+    },
+    {
+      "name": "GPT-6.3 Astra (persistent)",
+      "model": "GPT-6.3 Astra",
+      "provider": "OpenAI",
+      "effort": "persistent",
+      "seconds": null,
+      "score": 62.9643205480681,
+      "cost": 18.533979625345363
+    },
+    {
+      "name": "Claude Opus 4.5 (non-reasoning)",
+      "model": "Claude Opus 4.5",
+      "provider": "Anthropic",
+      "effort": "off",
+      "seconds": null,
+      "score": null,
+      "cost": null
+    },
+    {
+      "name": "Claude Haiku 5.5 (xhigh)",
+      "model": "Claude Haiku 5.5",
+      "provider": "Anthropic",
+      "effort": "xhigh",
+      "seconds": 573.3144408513117,
+      "score": 34.5882708981578,
+      "cost": 1.0923684967508454
+    },
+    {
+      "name": "Gemini 1.5 Flash (Sep)",
+      "model": "Gemini 1.5 Flash (Sep '24)",
+      "provider": "Google",
+      "effort": "—",
+      "seconds": null,
+      "score": null,
+      "cost": null
+    },
+    {
+      "name": "GPT-5.6 Luna (max)",
+      "model": "GPT-5.6 Luna",
+      "provider": "OpenAI",
+      "effort": "max",
+      "seconds": 580.3867670017195,
+      "score": 23.7902433286348,
+      "cost": 0.3440029187415267
+    },
+    {
+      "name": "Claude Haiku 5.5 (low)",
+      "model": "Claude Haiku 5.5",
+      "provider": "Anthropic",
+      "effort": "low",
+      "seconds": 129.9788557163963,
+      "score": 18.6180055310996,
+      "cost": 0.1247249552687473
+    },
+    {
+      "name": "GPT-4o mini Realtime (Dec)",
+      "model": "GPT-4o mini Realtime (Dec '24)",
+      "provider": "OpenAI",
+      "effort": "—",
+      "seconds": null,
+      "score": null,
+      "cost": null
+    },
+    {
+      "name": "Claude Opus 4.6 (non-reasoning, high)",
+      "model": "Claude Opus 4.6",
+      "provider": "Anthropic",
+      "effort": "high",
+      "seconds": null,
+      "score": null,
+      "cost": null
+    },
+    {
+      "name": "Claude Opus 5.5 (low)",
+      "model": "Claude Opus 5.5",
+      "provider": "Anthropic",
+      "effort": "low",
+      "seconds": 176.86361063142317,
+      "score": 34.752785007759,
+      "cost": 0.9755293224458845
+    },
+    {
+      "name": "GPT-5 (high)",
+      "model": "GPT-5",
+      "provider": "OpenAI",
+      "effort": "high",
+      "seconds": null,
+      "score": null,
+      "cost": null
+    },
+    {
+      "name": "Gemini 4 Argon (medium)",
+      "model": "Gemini 4 Argon",
+      "provider": "Google",
+      "effort": "medium",
+      "seconds": 1670.945455496283,
+      "score": 47.7050699299147,
+      "cost": 8.629243138175465
+    },
+    {
+      "name": "GPT-5.4 (non-reasoning)",
+      "model": "GPT-5.4",
+      "provider": "OpenAI",
+      "effort": "off",
+      "seconds": null,
+      "score": null,
+      "cost": null
+    },
+    {
+      "name": "GPT-5.2 (xhigh)",
+      "model": "GPT-5.2",
+      "provider": "OpenAI",
+      "effort": "xhigh",
+      "seconds": null,
+      "score": null,
+      "cost": null
+    },
+    {
+      "name": "GPT-5.1 (high)",
+      "model": "GPT-5.1",
+      "provider": "OpenAI",
+      "effort": "high",
+      "seconds": null,
+      "score": null,
+      "cost": null
+    },
+    {
+      "name": "Gemini 3.5 Flash (medium)",
+      "model": "Gemini 3.5 Flash",
+      "provider": "Google",
+      "effort": "medium",
+      "seconds": null,
+      "score": null,
+      "cost": null
+    },
+    {
+      "name": "Claude 4 Opus (non-reasoning)",
+      "model": "Claude 4 Opus",
+      "provider": "Anthropic",
+      "effort": "off",
+      "seconds": null,
+      "score": null,
+      "cost": null
+    },
+    {
+      "name": "PALM-2",
+      "model": "PALM-2",
+      "provider": "Google",
+      "effort": "—",
+      "seconds": null,
+      "score": null,
+      "cost": null
+    },
+    {
+      "name": "GPT-6 Sol (high)",
+      "model": "GPT-6 Sol",
+      "provider": "OpenAI",
+      "effort": "high",
+      "seconds": null,
+      "score": null,
+      "cost": null
+    },
+    {
+      "name": "Gemma 4 E4B (non-reasoning)",
+      "model": "Gemma 4 E4B",
+      "provider": "Google",
+      "effort": "off",
+      "seconds": null,
+      "score": null,
+      "cost": null
+    },
+    {
+      "name": "GPT-5.4 (low)",
+      "model": "GPT-5.4",
+      "provider": "OpenAI",
+      "effort": "low",
+      "seconds": null,
+      "score": null,
+      "cost": null
+    },
+    {
+      "name": "Claude Opus 4.6 (max)",
+      "model": "Claude Opus 4.6",
+      "provider": "Anthropic",
+      "effort": "max",
+      "seconds": null,
+      "score": null,
+      "cost": null
+    },
+    {
+      "name": "Gemini 2.5 Flash (Apr) (non-reasoning)",
+      "model": "Gemini 2.5 Flash Preview",
+      "provider": "Google",
+      "effort": "off",
+      "seconds": null,
+      "score": null,
+      "cost": null
+    },
+    {
+      "name": "GPT-4o (Mar)",
+      "model": "GPT-4o (March 2025, chatgpt-4o-latest)",
+      "provider": "OpenAI",
+      "effort": "—",
+      "seconds": null,
+      "score": null,
+      "cost": null
+    },
+    {
+      "name": "Astra for Law 6.2 (max)",
+      "model": "Astra for Law 6.2",
+      "provider": "OpenAI",
+      "effort": "max",
+      "seconds": null,
+      "score": null,
+      "cost": null
+    },
+    {
+      "name": "GPT-5.6 Luna (medium)",
+      "model": "GPT-5.6 Luna",
+      "provider": "OpenAI",
+      "effort": "medium",
+      "seconds": null,
+      "score": null,
+      "cost": null
+    },
+    {
+      "name": "GPT-6.2 Astra (xhigh)",
+      "model": "GPT-6.2 Astra",
+      "provider": "OpenAI",
+      "effort": "xhigh",
+      "seconds": 577.2944605184194,
+      "score": 61.762252739159,
+      "cost": 2.5211433764120375
+    },
+    {
+      "name": "Claude Fable 5.2 (max)",
+      "model": "Claude Fable 5.2",
+      "provider": "Anthropic",
+      "effort": "max",
+      "seconds": 2506.4773446653976,
+      "score": 64.7656159586463,
+      "cost": 26.53855780398091
+    },
+    {
+      "name": "Gemini 3.1 Flash-Lite",
+      "model": "Gemini 3.1 Flash-Lite",
+      "provider": "Google",
+      "effort": "high",
+      "seconds": 53.738325900769304,
+      "score": 6.15684082814488,
+      "cost": 0.2064601666885213
+    },
+    {
+      "name": "GPT-5.3 Codex (xhigh)",
+      "model": "GPT-5.3 Codex",
+      "provider": "OpenAI",
+      "effort": "xhigh",
+      "seconds": null,
+      "score": null,
+      "cost": null
+    },
+    {
+      "name": "o1",
+      "model": "o1",
+      "provider": "OpenAI",
+      "effort": "—",
+      "seconds": null,
+      "score": null,
+      "cost": null
+    },
+    {
+      "name": "GPT-5.4 Pro (xhigh)",
+      "model": "GPT-5.4 Pro",
+      "provider": "OpenAI",
+      "effort": "xhigh",
+      "seconds": null,
+      "score": null,
+      "cost": null
+    },
+    {
+      "name": "GPT-4.5 (Preview)",
+      "model": "GPT-4.5 (Preview)",
+      "provider": "OpenAI",
+      "effort": "—",
+      "seconds": null,
+      "score": null,
+      "cost": null
+    },
+    {
+      "name": "GPT-5 Codex (high)",
+      "model": "GPT-5 Codex",
+      "provider": "OpenAI",
+      "effort": "high",
+      "seconds": null,
+      "score": null,
+      "cost": null
+    },
+    {
+      "name": "GPT-5 (medium)",
+      "model": "GPT-5",
+      "provider": "OpenAI",
+      "effort": "medium",
+      "seconds": null,
+      "score": null,
+      "cost": null
+    },
+    {
+      "name": "Gemini 2.5 Pro (Mar)",
+      "model": "Gemini 2.5 Pro Preview (Mar' 25)",
+      "provider": "Google",
+      "effort": "—",
+      "seconds": null,
+      "score": null,
+      "cost": null
+    },
+    {
+      "name": "GPT-6 Luna (non-reasoning)",
+      "model": "GPT-6 Luna",
+      "provider": "OpenAI",
+      "effort": "off",
+      "seconds": 83.28622439261568,
+      "score": 9.44244373619813,
+      "cost": 0.09846358381071099
+    },
+    {
+      "name": "Gemini 2.5 Flash (Apr)",
+      "model": "Gemini 2.5 Flash Preview",
+      "provider": "Google",
+      "effort": "—",
+      "seconds": null,
+      "score": null,
+      "cost": null
+    },
+    {
+      "name": "GPT-4",
+      "model": "GPT-4",
+      "provider": "OpenAI",
+      "effort": "—",
+      "seconds": null,
+      "score": null,
+      "cost": null
+    },
+    {
+      "name": "Gemini 2.5 Flash (non-reasoning)",
+      "model": "Gemini 2.5 Flash",
+      "provider": "Google",
+      "effort": "off",
+      "seconds": null,
+      "score": null,
+      "cost": null
+    },
+    {
+      "name": "GPT-5.5 (medium)",
+      "model": "GPT-5.5",
+      "provider": "OpenAI",
+      "effort": "medium",
+      "seconds": null,
+      "score": null,
+      "cost": null
+    },
+    {
+      "name": "GPT-5.2 (non-reasoning)",
+      "model": "GPT-5.2",
+      "provider": "OpenAI",
+      "effort": "off",
+      "seconds": null,
+      "score": null,
+      "cost": null
+    },
+    {
+      "name": "Gemma 4 26B A4B",
+      "model": "Gemma 4 26B A4B",
+      "provider": "Google",
+      "effort": "—",
+      "seconds": 1023.6304368573552,
+      "score": 3.97138310569178,
+      "cost": 0.15756767348150105
+    },
+    {
+      "name": "GPT-5.6 Sol (medium)",
+      "model": "GPT-5.6 Sol",
+      "provider": "OpenAI",
+      "effort": "medium",
+      "seconds": null,
+      "score": null,
+      "cost": null
+    },
+    {
+      "name": "GPT-5.5 (non-reasoning)",
+      "model": "GPT-5.5",
+      "provider": "OpenAI",
+      "effort": "off",
+      "seconds": null,
+      "score": null,
+      "cost": null
+    },
+    {
+      "name": "GPT-6 Luna (max)",
+      "model": "GPT-6 Luna",
+      "provider": "OpenAI",
+      "effort": "max",
+      "seconds": 501.5086725566963,
+      "score": 27.8552004938153,
+      "cost": 0.20377026395429326
+    },
+    {
+      "name": "Gemma 4 26B A4B (non-reasoning)",
+      "model": "Gemma 4 26B A4B",
+      "provider": "Google",
+      "effort": "off",
+      "seconds": null,
+      "score": null,
+      "cost": null
+    },
+    {
+      "name": "Claude Opus 5 (high)",
+      "model": "Claude Opus 5",
+      "provider": "Anthropic",
+      "effort": "high",
+      "seconds": null,
+      "score": null,
+      "cost": null
+    },
+    {
+      "name": "Gemini 2.5 Flash-Lite (Sep) (non-reasoning)",
+      "model": "Gemini 2.5 Flash-Lite Preview (Sep '25)",
+      "provider": "Google",
+      "effort": "off",
+      "seconds": null,
+      "score": null,
+      "cost": null
+    },
+    {
+      "name": "GPT-4.1 nano",
+      "model": "GPT-4.1 nano",
+      "provider": "OpenAI",
+      "effort": "—",
+      "seconds": null,
+      "score": null,
+      "cost": null
+    },
+    {
+      "name": "Gemini 3.8 Flash (medium)",
+      "model": "Gemini 3.8 Flash",
+      "provider": "Google",
+      "effort": "medium",
+      "seconds": 732.8932347395341,
+      "score": 30.078569475636,
+      "cost": 2.606414335838669
+    },
+    {
+      "name": "Gemma 4 E2B (non-reasoning)",
+      "model": "Gemma 4 E2B",
+      "provider": "Google",
+      "effort": "off",
+      "seconds": null,
+      "score": null,
+      "cost": null
+    },
+    {
+      "name": "GPT-6.2 Astra (max)",
+      "model": "GPT-6.2 Astra",
+      "provider": "OpenAI",
+      "effort": "max",
+      "seconds": 1026.2362701363077,
+      "score": 62.189304109902,
+      "cost": 3.9979061566801852
+    },
+    {
+      "name": "GPT-6.3 Astra (high)",
+      "model": "GPT-6.3 Astra",
+      "provider": "OpenAI",
+      "effort": "high",
+      "seconds": 248.28115751945273,
+      "score": 61.0519718589323,
+      "cost": 1.9509681150025477
+    },
+    {
+      "name": "Claude Fable 5.2 (xhigh)",
+      "model": "Claude Fable 5.2",
+      "provider": "Anthropic",
+      "effort": "xhigh",
+      "seconds": 1493.508001267603,
+      "score": 62.2167392403357,
+      "cost": 14.828587632511116
+    },
+    {
+      "name": "GPT-4 Turbo",
+      "model": "GPT-4 Turbo",
+      "provider": "OpenAI",
+      "effort": "—",
+      "seconds": null,
+      "score": null,
+      "cost": null
+    },
+    {
+      "name": "GPT-6 Sol (medium)",
+      "model": "GPT-6 Sol",
+      "provider": "OpenAI",
+      "effort": "medium",
+      "seconds": null,
+      "score": null,
+      "cost": null
+    },
+    {
+      "name": "Claude 3 Opus",
+      "model": "Claude 3 Opus",
+      "provider": "Anthropic",
+      "effort": "—",
+      "seconds": null,
+      "score": null,
+      "cost": null
+    },
+    {
+      "name": "Gemini 3.6 Flash (high)",
+      "model": "Gemini 3.6 Flash",
+      "provider": "Google",
+      "effort": "high",
+      "seconds": null,
+      "score": null,
+      "cost": null
+    },
+    {
+      "name": "Gemini 3 Flash (non-reasoning)",
+      "model": "Gemini 3 Flash Preview",
+      "provider": "Google",
+      "effort": "off",
+      "seconds": null,
+      "score": null,
+      "cost": null
+    },
+    {
+      "name": "Gemini 2.0 Flash-Lite (Feb)",
+      "model": "Gemini 2.0 Flash-Lite (Feb '25)",
+      "provider": "Google",
+      "effort": "—",
+      "seconds": null,
+      "score": null,
+      "cost": null
+    },
+    {
+      "name": "GPT-5.6 Sol (non-reasoning)",
+      "model": "GPT-5.6 Sol",
+      "provider": "OpenAI",
+      "effort": "off",
+      "seconds": null,
+      "score": null,
+      "cost": null
+    },
+    {
+      "name": "Gemini 4 Neon (xhigh)",
+      "model": "Gemini 4 Neon",
+      "provider": "Google",
+      "effort": "xhigh",
+      "seconds": 1236.5057857684374,
+      "score": 61.5497642907825,
+      "cost": 6.444838101104699
+    },
+    {
+      "name": "Gemini 3 Flash",
+      "model": "Gemini 3 Flash Preview",
+      "provider": "Google",
+      "effort": "—",
+      "seconds": null,
+      "score": null,
+      "cost": null
+    },
+    {
+      "name": "Claude Haiku 5.5 (max)",
+      "model": "Claude Haiku 5.5",
+      "provider": "Anthropic",
+      "effort": "max",
+      "seconds": 876.657584359449,
+      "score": 36.5350486385192,
+      "cost": 1.8651879055577645
+    },
+    {
+      "name": "GPT-6 Luna (high)",
+      "model": "GPT-6 Luna",
+      "provider": "OpenAI",
+      "effort": "high",
+      "seconds": 246.80475824950724,
+      "score": 21.4795221369633,
+      "cost": 0.08449759856565832
+    },
+    {
+      "name": "GPT-5 (low)",
+      "model": "GPT-5",
+      "provider": "OpenAI",
+      "effort": "low",
+      "seconds": null,
+      "score": null,
+      "cost": null
+    },
+    {
+      "name": "GPT-5.6 Terra (high)",
+      "model": "GPT-5.6 Terra",
+      "provider": "OpenAI",
+      "effort": "high",
+      "seconds": null,
+      "score": null,
+      "cost": null
+    },
+    {
+      "name": "GPT-6.2 Sol (medium)",
+      "model": "GPT-6.2 Sol",
+      "provider": "OpenAI",
+      "effort": "medium",
+      "seconds": 218.6893749848423,
+      "score": 52.4252053351351,
+      "cost": 0.40605590960076604
+    },
+    {
+      "name": "Claude Instant",
+      "model": "Claude Instant",
+      "provider": "Anthropic",
+      "effort": "—",
+      "seconds": null,
+      "score": null,
+      "cost": null
+    },
+    {
+      "name": "Gemini 2.5 Flash-Lite (Sep)",
+      "model": "Gemini 2.5 Flash-Lite Preview (Sep '25)",
+      "provider": "Google",
+      "effort": "—",
+      "seconds": null,
+      "score": null,
+      "cost": null
+    },
+    {
+      "name": "o4-mini (high)",
+      "model": "o4-mini",
+      "provider": "OpenAI",
+      "effort": "high",
+      "seconds": null,
+      "score": null,
+      "cost": null
+    },
+    {
+      "name": "GPT-5.2 (medium)",
+      "model": "GPT-5.2",
+      "provider": "OpenAI",
+      "effort": "medium",
+      "seconds": null,
+      "score": null,
+      "cost": null
+    },
+    {
+      "name": "GPT-5.6 Luna (xhigh)",
+      "model": "GPT-5.6 Luna",
+      "provider": "OpenAI",
+      "effort": "xhigh",
+      "seconds": null,
+      "score": null,
+      "cost": null
+    },
+    {
+      "name": "Gemini 2.5 Flash (Sep) (non-reasoning)",
+      "model": "Gemini 2.5 Flash Preview (Sep '25)",
+      "provider": "Google",
+      "effort": "off",
+      "seconds": null,
+      "score": null,
+      "cost": null
+    },
+    {
+      "name": "GPT-5.4 nano (medium)",
+      "model": "GPT-5.4 nano",
+      "provider": "OpenAI",
+      "effort": "medium",
+      "seconds": null,
+      "score": null,
+      "cost": null
+    },
+    {
+      "name": "Gemini 4 Hydrogen (low)",
+      "model": "Gemini 4 Hydrogen",
+      "provider": "Google",
+      "effort": "low",
+      "seconds": 78.43796289266092,
+      "score": 26.8936694361562,
+      "cost": 0.36737118527242985
+    },
+    {
+      "name": "Claude 4 Opus",
+      "model": "Claude 4 Opus",
+      "provider": "Anthropic",
+      "effort": "—",
+      "seconds": null,
+      "score": null,
+      "cost": null
+    },
+    {
+      "name": "Gemini 3.8 Flash (high)",
+      "model": "Gemini 3.8 Flash",
+      "provider": "Google",
+      "effort": "high",
+      "seconds": 886.4658134714011,
+      "score": 30.695296844214,
+      "cost": 3.021722891154753
+    },
+    {
+      "name": "GPT-5.6 Sol (high)",
+      "model": "GPT-5.6 Sol",
+      "provider": "OpenAI",
+      "effort": "high",
+      "seconds": null,
+      "score": null,
+      "cost": null
+    },
+    {
+      "name": "GPT-3.5 Turbo (0613)",
+      "model": "GPT-3.5 Turbo (0613)",
+      "provider": "OpenAI",
+      "effort": "—",
+      "seconds": null,
+      "score": null,
+      "cost": null
+    },
+    {
+      "name": "GPT-6.3 Astra (medium)",
+      "model": "GPT-6.3 Astra",
+      "provider": "OpenAI",
+      "effort": "medium",
+      "seconds": 138.29905735420596,
+      "score": 57.2415063948594,
+      "cost": 1.0135746106825076
+    },
+    {
+      "name": "GPT-4o (Aug)",
+      "model": "GPT-4o (Aug '24)",
+      "provider": "OpenAI",
+      "effort": "—",
+      "seconds": null,
+      "score": null,
+      "cost": null
+    },
+    {
+      "name": "GPT-6.2 Astra (medium)",
+      "model": "GPT-6.2 Astra",
+      "provider": "OpenAI",
+      "effort": "medium",
+      "seconds": 331.3244373015855,
+      "score": 57.0491302643707,
+      "cost": 1.6176877362867854
+    },
+    {
+      "name": "Gemini 1.0 Pro",
+      "model": "Gemini 1.0 Pro",
+      "provider": "Google",
+      "effort": "—",
+      "seconds": null,
+      "score": null,
+      "cost": null
+    },
+    {
+      "name": "GPT-5 nano (medium)",
+      "model": "GPT-5 nano",
+      "provider": "OpenAI",
+      "effort": "medium",
+      "seconds": null,
+      "score": null,
+      "cost": null
+    },
+    {
+      "name": "Gemini 4 Carbon (high)",
+      "model": "Gemini 4 Carbon",
+      "provider": "Google",
+      "effort": "high",
+      "seconds": 1609.0663486645317,
+      "score": 60.1267489305361,
+      "cost": 7.755545745286556
+    },
+    {
+      "name": "Claude 4.5 Sonnet",
+      "model": "Claude 4.5 Sonnet",
+      "provider": "Anthropic",
+      "effort": "—",
+      "seconds": null,
+      "score": null,
+      "cost": null
+    },
+    {
+      "name": "Claude 4.5 Sonnet (non-reasoning)",
+      "model": "Claude 4.5 Sonnet",
+      "provider": "Anthropic",
+      "effort": "off",
+      "seconds": null,
+      "score": null,
+      "cost": null
+    },
+    {
+      "name": "GPT-6 Sol (Daybreak Blue, max)",
+      "model": "GPT-6 Sol",
+      "provider": "OpenAI",
+      "effort": "max",
+      "seconds": null,
+      "score": null,
+      "cost": null
+    },
+    {
+      "name": "Gemini 1.5 Flash-8B",
+      "model": "Gemini 1.5 Flash-8B",
+      "provider": "Google",
+      "effort": "—",
+      "seconds": null,
+      "score": null,
+      "cost": null
+    },
+    {
+      "name": "Claude Sonnet 5.5 (xhigh)",
+      "model": "Claude Sonnet 5.5",
+      "provider": "Anthropic",
+      "effort": "xhigh",
+      "seconds": 855.5399515560821,
+      "score": 49.8735277282191,
+      "cost": 4.091984916321919
+    },
+    {
+      "name": "Claude Opus 4.8 (max)",
+      "model": "Claude Opus 4.8",
+      "provider": "Anthropic",
+      "effort": "max",
+      "seconds": null,
+      "score": null,
+      "cost": null
+    },
+    {
+      "name": "Claude Sonnet 5 (xhigh)",
+      "model": "Claude Sonnet 5",
+      "provider": "Anthropic",
+      "effort": "xhigh",
+      "seconds": null,
+      "score": null,
+      "cost": null
+    },
+    {
+      "name": "Claude Fable 5.1 (xhigh)",
+      "model": "Claude Fable 5.1",
+      "provider": "Anthropic",
+      "effort": "xhigh",
+      "seconds": 1138.1790572896898,
+      "score": 50.0408215056713,
+      "cost": 10.847474706140272
+    },
+    {
+      "name": "Gemini 4 Neon (high)",
+      "model": "Gemini 4 Neon",
+      "provider": "Google",
+      "effort": "high",
+      "seconds": 729.8696762566062,
+      "score": 59.8209643895434,
+      "cost": 3.7427499092845027
+    },
+    {
+      "name": "GPT-5.6 Terra (non-reasoning)",
+      "model": "GPT-5.6 Terra",
+      "provider": "OpenAI",
+      "effort": "off",
+      "seconds": null,
+      "score": null,
+      "cost": null
+    },
+    {
+      "name": "Claude Fable 5.1 (high)",
+      "model": "Claude Fable 5.1",
+      "provider": "Anthropic",
+      "effort": "high",
+      "seconds": 786.2389625527268,
+      "score": 47.174988245604,
+      "cost": 7.539956160226559
+    },
+    {
+      "name": "Claude 2.1",
+      "model": "Claude 2.1",
+      "provider": "Anthropic",
+      "effort": "—",
+      "seconds": null,
+      "score": null,
+      "cost": null
+    },
+    {
+      "name": "GPT-5.6 Terra (xhigh)",
+      "model": "GPT-5.6 Terra",
+      "provider": "OpenAI",
+      "effort": "xhigh",
+      "seconds": null,
+      "score": null,
+      "cost": null
+    },
+    {
+      "name": "GPT-4.1 mini",
+      "model": "GPT-4.1 mini",
+      "provider": "OpenAI",
+      "effort": "—",
+      "seconds": null,
+      "score": null,
+      "cost": null
+    },
+    {
+      "name": "GPT-6.2 Sol (max)",
+      "model": "GPT-6.2 Sol",
+      "provider": "OpenAI",
+      "effort": "max",
+      "seconds": 661.4445591438271,
+      "score": 57.2576209885477,
+      "cost": 1.014379970300768
+    },
+    {
+      "name": "GPT-6.1 Sol (medium)",
+      "model": "GPT-6.1 Sol",
+      "provider": "OpenAI",
+      "effort": "medium",
+      "seconds": 316.25429082089204,
+      "score": 46.3468797067114,
+      "cost": 0.380058297330621
+    },
+    {
+      "name": "GPT-6 Astra (low)",
+      "model": "GPT-6 Astra",
+      "provider": "OpenAI",
+      "effort": "low",
+      "seconds": 180.30545606953677,
+      "score": 43.4864974743676,
+      "cost": 1.535823112733084
+    },
+    {
+      "name": "Gemini 3 Deep Think",
+      "model": "Gemini 3 Deep Think",
+      "provider": "Google",
+      "effort": "—",
+      "seconds": null,
+      "score": null,
+      "cost": null
+    },
+    {
+      "name": "Claude 4.5 Haiku",
+      "model": "Claude 4.5 Haiku",
+      "provider": "Anthropic",
+      "effort": "—",
+      "seconds": 237.5506992254671,
+      "score": 7.43033851624488,
+      "cost": 0.5317769104171033
+    },
+    {
+      "name": "Claude 4 Sonnet",
+      "model": "Claude 4 Sonnet",
+      "provider": "Anthropic",
+      "effort": "—",
+      "seconds": null,
+      "score": null,
+      "cost": null
+    },
+    {
+      "name": "GPT-6.2 Sol (low)",
+      "model": "GPT-6.2 Sol",
+      "provider": "OpenAI",
+      "effort": "low",
+      "seconds": 100.84422262621524,
+      "score": 40.552508943285,
+      "cost": 0.18358471526572703
+    },
+    {
+      "name": "Gemma 3n E4B",
+      "model": "Gemma 3n E4B Instruct",
+      "provider": "Google",
+      "effort": "—",
+      "seconds": null,
+      "score": null,
+      "cost": null
+    },
+    {
+      "name": "GPT-5.4 (xhigh)",
+      "model": "GPT-5.4",
+      "provider": "OpenAI",
+      "effort": "xhigh",
+      "seconds": null,
+      "score": null,
+      "cost": null
+    },
+    {
+      "name": "Gemma 3n E2B",
+      "model": "Gemma 3n E2B Instruct",
+      "provider": "Google",
+      "effort": "—",
+      "seconds": null,
+      "score": null,
+      "cost": null
+    },
+    {
+      "name": "GPT-5.6 Luna (high)",
+      "model": "GPT-5.6 Luna",
+      "provider": "OpenAI",
+      "effort": "high",
+      "seconds": null,
+      "score": null,
+      "cost": null
+    },
+    {
+      "name": "Gemini 1.5 Flash (May)",
+      "model": "Gemini 1.5 Flash (May '24)",
+      "provider": "Google",
+      "effort": "—",
+      "seconds": null,
+      "score": null,
+      "cost": null
+    },
+    {
+      "name": "Claude 3.5 Sonnet (June)",
+      "model": "Claude 3.5 Sonnet (June '24)",
+      "provider": "Anthropic",
+      "effort": "—",
+      "seconds": null,
+      "score": null,
+      "cost": null
+    },
+    {
+      "name": "GPT-5.4 mini (non-reasoning)",
+      "model": "GPT-5.4 mini",
+      "provider": "OpenAI",
+      "effort": "off",
+      "seconds": null,
+      "score": null,
+      "cost": null
+    },
+    {
+      "name": "Claude Haiku 5.5 (medium)",
+      "model": "Claude Haiku 5.5",
+      "provider": "Anthropic",
+      "effort": "medium",
+      "seconds": 244.68949091743025,
+      "score": 24.6013254343023,
+      "cost": 0.344345075933835
+    },
+    {
+      "name": "Gemma 4 E2B",
+      "model": "Gemma 4 E2B",
+      "provider": "Google",
+      "effort": "—",
+      "seconds": null,
+      "score": null,
+      "cost": null
+    },
+    {
+      "name": "GPT-6.1 Terra (max)",
+      "model": "GPT-6.1 Terra",
+      "provider": "OpenAI",
+      "effort": "max",
+      "seconds": 947.8729938462511,
+      "score": 51.3907865344692,
+      "cost": 0.961108031081634
+    },
+    {
+      "name": "GPT-5.5 (high)",
+      "model": "GPT-5.5",
+      "provider": "OpenAI",
+      "effort": "high",
+      "seconds": null,
+      "score": null,
+      "cost": null
+    },
+    {
+      "name": "Claude Sonnet 5.5 (max)",
+      "model": "Claude Sonnet 5.5",
+      "provider": "Anthropic",
+      "effort": "max",
+      "seconds": 1937.7005288541645,
+      "score": 54.7282014953324,
+      "cost": 10.020621343395753
+    },
+    {
+      "name": "Gemini 3.7 Flash (high)",
+      "model": "Gemini 3.7 Flash",
+      "provider": "Google",
+      "effort": "high",
+      "seconds": null,
+      "score": null,
+      "cost": null
+    },
+    {
+      "name": "GPT-6.1 Sol (max)",
+      "model": "GPT-6.1 Sol",
+      "provider": "OpenAI",
+      "effort": "max",
+      "seconds": 1584.1331076858933,
+      "score": 54.6592388643199,
+      "cost": 1.458138214822144
+    },
+    {
+      "name": "Claude 3 Sonnet",
+      "model": "Claude 3 Sonnet",
+      "provider": "Anthropic",
+      "effort": "—",
+      "seconds": null,
+      "score": null,
+      "cost": null
+    },
+    {
+      "name": "Gemini 3 Pro Preview (low)",
+      "model": "Gemini 3 Pro Preview",
+      "provider": "Google",
+      "effort": "low",
+      "seconds": null,
+      "score": null,
+      "cost": null
+    },
+    {
+      "name": "Gemini 4 Carbon (low)",
+      "model": "Gemini 4 Carbon",
+      "provider": "Google",
+      "effort": "low",
+      "seconds": 1188.6992372056066,
+      "score": 54.1701063997873,
+      "cost": 7.186577262951972
+    },
+    {
+      "name": "GPT-4o (ChatGPT)",
+      "model": "GPT-4o (ChatGPT)",
+      "provider": "OpenAI",
+      "effort": "—",
+      "seconds": null,
+      "score": null,
+      "cost": null
+    },
+    {
+      "name": "o1-mini",
+      "model": "o1-mini",
+      "provider": "OpenAI",
+      "effort": "—",
+      "seconds": null,
+      "score": null,
+      "cost": null
+    },
+    {
+      "name": "GPT-4o mini",
+      "model": "GPT-4o mini",
+      "provider": "OpenAI",
+      "effort": "—",
+      "seconds": null,
+      "score": null,
+      "cost": null
+    },
+    {
+      "name": "Claude Opus 5 (max)",
+      "model": "Claude Opus 5",
+      "provider": "Anthropic",
+      "effort": "max",
+      "seconds": 1597.4647088679917,
+      "score": 44.1646231569372,
+      "cost": 11.821495652976125
+    },
+    {
+      "name": "Claude Sonnet 5 (high)",
+      "model": "Claude Sonnet 5",
+      "provider": "Anthropic",
+      "effort": "high",
+      "seconds": null,
+      "score": null,
+      "cost": null
+    },
+    {
+      "name": "GPT-5.4 mini (xhigh)",
+      "model": "GPT-5.4 mini",
+      "provider": "OpenAI",
+      "effort": "xhigh",
+      "seconds": null,
+      "score": null,
+      "cost": null
+    },
+    {
+      "name": "Claude Sonnet 5.5 (low)",
+      "model": "Claude Sonnet 5.5",
+      "provider": "Anthropic",
+      "effort": "low",
+      "seconds": 153.9251678533409,
+      "score": 25.599199499284,
+      "cost": 0.5113424463897498
+    },
+    {
+      "name": "Gemini 3.1 Pro Preview",
+      "model": "Gemini 3.1 Pro Preview",
+      "provider": "Google",
+      "effort": "—",
+      "seconds": null,
+      "score": null,
+      "cost": null
+    },
+    {
+      "name": "GPT-5 mini (minimal)",
+      "model": "GPT-5 mini",
+      "provider": "OpenAI",
+      "effort": "minimal",
+      "seconds": null,
+      "score": null,
+      "cost": null
+    },
+    {
+      "name": "Gemini 2.0 Flash",
+      "model": "Gemini 2.0 Flash (Feb '25)",
+      "provider": "Google",
+      "effort": "—",
+      "seconds": null,
+      "score": null,
+      "cost": null
+    },
+    {
+      "name": "GPT-5.6 Terra (max)",
+      "model": "GPT-5.6 Terra",
+      "provider": "OpenAI",
+      "effort": "max",
+      "seconds": 716.0302467189262,
+      "score": 32.242346264636,
+      "cost": 3.8675021122192863
+    },
+    {
+      "name": "Gemma 3n E4B (May)",
+      "model": "Gemma 3n E4B Instruct Preview (May '25)",
+      "provider": "Google",
+      "effort": "—",
+      "seconds": null,
+      "score": null,
+      "cost": null
+    },
+    {
+      "name": "GPT-6 Luna (low)",
+      "model": "GPT-6 Luna",
+      "provider": "OpenAI",
+      "effort": "low",
+      "seconds": 27.34040006014418,
+      "score": 9.66610812336462,
+      "cost": 0.005570110588520392
+    },
+    {
+      "name": "GPT-4o (Nov)",
+      "model": "GPT-4o (Nov '24)",
+      "provider": "OpenAI",
+      "effort": "—",
+      "seconds": null,
+      "score": null,
+      "cost": null
+    },
+    {
+      "name": "GPT-5.4 nano (non-reasoning)",
+      "model": "GPT-5.4 nano",
+      "provider": "OpenAI",
+      "effort": "off",
+      "seconds": null,
+      "score": null,
+      "cost": null
+    },
+    {
+      "name": "Claude 4.5 Haiku (non-reasoning)",
+      "model": "Claude 4.5 Haiku",
+      "provider": "Anthropic",
+      "effort": "off",
+      "seconds": null,
+      "score": null,
+      "cost": null
+    },
+    {
+      "name": "GPT-5 mini (medium)",
+      "model": "GPT-5 mini",
+      "provider": "OpenAI",
+      "effort": "medium",
+      "seconds": null,
+      "score": null,
+      "cost": null
+    },
+    {
+      "name": "GPT-5 (minimal)",
+      "model": "GPT-5",
+      "provider": "OpenAI",
+      "effort": "minimal",
+      "seconds": null,
+      "score": null,
+      "cost": null
+    },
+    {
+      "name": "DiffusionGemma 26B A4B",
+      "model": "DiffusionGemma 26B A4B",
+      "provider": "Google",
+      "effort": "—",
+      "seconds": null,
+      "score": null,
+      "cost": null
+    },
+    {
+      "name": "GPT-5.5 Instant (June 2026)",
+      "model": "GPT-5.5 Instant (June 2026)",
+      "provider": "OpenAI",
+      "effort": "—",
+      "seconds": null,
+      "score": null,
+      "cost": null
+    },
+    {
+      "name": "GPT-6.1 Terra (medium)",
+      "model": "GPT-6.1 Terra",
+      "provider": "OpenAI",
+      "effort": "medium",
+      "seconds": 179.92338008293822,
+      "score": 38.1147026172924,
+      "cost": 0.16880458238389412
+    },
+    {
+      "name": "GPT-6 Sol (max)",
+      "model": "GPT-6 Sol",
+      "provider": "OpenAI",
+      "effort": "max",
+      "seconds": 447.2461027116515,
+      "score": 44.1049959799214,
+      "cost": 3.278179502270123
+    },
+    {
+      "name": "Gemini 2.0 Pro Experimental",
+      "model": "Gemini 2.0 Pro Experimental (Feb '25)",
+      "provider": "Google",
+      "effort": "—",
+      "seconds": null,
+      "score": null,
+      "cost": null
+    },
+    {
+      "name": "Gemini 2.5 Flash (Sep)",
+      "model": "Gemini 2.5 Flash Preview (Sep '25)",
+      "provider": "Google",
+      "effort": "—",
+      "seconds": null,
+      "score": null,
+      "cost": null
+    },
+    {
+      "name": "GPT-5.5 (low)",
+      "model": "GPT-5.5",
+      "provider": "OpenAI",
+      "effort": "low",
+      "seconds": null,
+      "score": null,
+      "cost": null
+    },
+    {
+      "name": "GPT-6.1 Terra (low)",
+      "model": "GPT-6.1 Terra",
+      "provider": "OpenAI",
+      "effort": "low",
+      "seconds": 74.59598591555128,
+      "score": 29.4169280792131,
+      "cost": 0.07133756205169729
+    },
+    {
+      "name": "gpt-oss-120b (low)",
+      "model": "gpt-oss-120b",
+      "provider": "OpenAI",
+      "effort": "low",
+      "seconds": null,
+      "score": null,
+      "cost": null
+    },
+    {
+      "name": "o3-pro",
+      "model": "o3-pro",
+      "provider": "OpenAI",
+      "effort": "—",
+      "seconds": null,
+      "score": null,
+      "cost": null
+    },
+    {
+      "name": "GPT-5.6 Terra (low)",
+      "model": "GPT-5.6 Terra",
+      "provider": "OpenAI",
+      "effort": "low",
+      "seconds": null,
+      "score": null,
+      "cost": null
+    },
+    {
+      "name": "GPT-6.2 Astra (low)",
+      "model": "GPT-6.2 Astra",
+      "provider": "OpenAI",
+      "effort": "low",
+      "seconds": 141.52973561561868,
+      "score": 45.6504174923967,
+      "cost": 0.661705400010306
+    },
+    {
+      "name": "Claude 4.1 Opus",
+      "model": "Claude 4.1 Opus",
+      "provider": "Anthropic",
+      "effort": "—",
+      "seconds": null,
+      "score": null,
+      "cost": null
+    },
+    {
+      "name": "Gemma 4 31B",
+      "model": "Gemma 4 31B",
+      "provider": "Google",
+      "effort": "—",
+      "seconds": null,
+      "score": 4.38438284215374,
+      "cost": null
+    },
+    {
+      "name": "Claude Fable 5",
+      "model": "Claude Fable 5",
+      "provider": "Anthropic",
+      "effort": "max",
+      "seconds": null,
+      "score": null,
+      "cost": null
+    },
+    {
+      "name": "GPT-6.2 Sol (high)",
+      "model": "GPT-6.2 Sol",
+      "provider": "OpenAI",
+      "effort": "high",
+      "seconds": 343.54377685133784,
+      "score": 54.8393607736891,
+      "cost": 0.563644652221075
+    },
+    {
+      "name": "Claude Fable 5.2 (low)",
+      "model": "Claude Fable 5.2",
+      "provider": "Anthropic",
+      "effort": "low",
+      "seconds": 337.3066727781986,
+      "score": 53.8923138799182,
+      "cost": 3.097241904274546
+    },
+    {
+      "name": "Claude 4 Sonnet (non-reasoning)",
+      "model": "Claude 4 Sonnet",
+      "provider": "Anthropic",
+      "effort": "off",
+      "seconds": null,
+      "score": null,
+      "cost": null
+    },
+    {
+      "name": "Gemma 4 31B (non-reasoning)",
+      "model": "Gemma 4 31B",
+      "provider": "Google",
+      "effort": "off",
+      "seconds": null,
+      "score": null,
+      "cost": null
+    },
+    {
+      "name": "GPT-5.1 (non-reasoning)",
+      "model": "GPT-5.1",
+      "provider": "OpenAI",
+      "effort": "off",
+      "seconds": null,
+      "score": null,
+      "cost": null
+    },
+    {
+      "name": "Gemini 3 Pro Preview (high)",
+      "model": "Gemini 3 Pro Preview",
+      "provider": "Google",
+      "effort": "high",
+      "seconds": null,
+      "score": null,
+      "cost": null
+    },
+    {
+      "name": "Gemma 3 1B",
+      "model": "Gemma 3 1B Instruct",
+      "provider": "Google",
+      "effort": "—",
+      "seconds": null,
+      "score": null,
+      "cost": null
+    },
+    {
+      "name": "Gemini 4 Argon (high)",
+      "model": "Gemini 4 Argon",
+      "provider": "Google",
+      "effort": "high",
+      "seconds": 1968.4732818224875,
+      "score": 50.513203691549,
+      "cost": 7.061649020760525
+    },
+    {
+      "name": "GPT-6 Sol (non-reasoning)",
+      "model": "GPT-6 Sol",
+      "provider": "OpenAI",
+      "effort": "off",
+      "seconds": null,
+      "score": null,
+      "cost": null
+    },
+    {
+      "name": "GPT-5.4 nano (xhigh)",
+      "model": "GPT-5.4 nano",
+      "provider": "OpenAI",
+      "effort": "xhigh",
+      "seconds": null,
+      "score": null,
+      "cost": null
+    },
+    {
+      "name": "Claude Sonnet 5 (non-reasoning)",
+      "model": "Claude Sonnet 5",
+      "provider": "Anthropic",
+      "effort": "off",
+      "seconds": null,
+      "score": null,
+      "cost": null
+    },
+    {
+      "name": "Gemma 4 E4B",
+      "model": "Gemma 4 E4B",
+      "provider": "Google",
+      "effort": "—",
+      "seconds": null,
+      "score": 4.78077714822335,
+      "cost": null
+    },
+    {
+      "name": "Claude 3.7 Sonnet (non-reasoning)",
+      "model": "Claude 3.7 Sonnet",
+      "provider": "Anthropic",
+      "effort": "off",
+      "seconds": null,
+      "score": null,
+      "cost": null
+    },
+    {
+      "name": "GPT-5.6 Sol (max)",
+      "model": "GPT-5.6 Sol",
+      "provider": "OpenAI",
+      "effort": "max",
+      "seconds": null,
+      "score": null,
+      "cost": null
+    },
+    {
+      "name": "GPT-5.6 Sol (xhigh)",
+      "model": "GPT-5.6 Sol",
+      "provider": "OpenAI",
+      "effort": "xhigh",
+      "seconds": null,
+      "score": null,
+      "cost": null
+    },
+    {
+      "name": "GPT-6 Sol (xhigh)",
+      "model": "GPT-6 Sol",
+      "provider": "OpenAI",
+      "effort": "xhigh",
+      "seconds": null,
+      "score": null,
+      "cost": null
+    },
+    {
+      "name": "Gemini 4 Hydrogen (xhigh)",
+      "model": "Gemini 4 Hydrogen",
+      "provider": "Google",
+      "effort": "xhigh",
+      "seconds": 824.2795795596305,
+      "score": 54.0707438832693,
+      "cost": 3.1601590757006157
+    },
+    {
+      "name": "Gemini 4 Hydrogen (high)",
+      "model": "Gemini 4 Hydrogen",
+      "provider": "Google",
+      "effort": "high",
+      "seconds": 455.7158647049138,
+      "score": 50.9891028971506,
+      "cost": 1.8733140062520008
+    },
+    {
+      "name": "GPT-5.6 Luna (non-reasoning)",
+      "model": "GPT-5.6 Luna",
+      "provider": "OpenAI",
+      "effort": "off",
+      "seconds": null,
+      "score": null,
+      "cost": null
+    },
+    {
+      "name": "Claude 2.0",
+      "model": "Claude 2.0",
+      "provider": "Anthropic",
+      "effort": "—",
+      "seconds": null,
+      "score": null,
+      "cost": null
+    },
+    {
+      "name": "Gemini 3.7 Flash (low)",
+      "model": "Gemini 3.7 Flash",
+      "provider": "Google",
+      "effort": "low",
+      "seconds": null,
+      "score": null,
+      "cost": null
+    },
+    {
+      "name": "Claude Opus 5.5 (xhigh)",
+      "model": "Claude Opus 5.5",
+      "provider": "Anthropic",
+      "effort": "xhigh",
+      "seconds": 923.0754201373343,
+      "score": 57.5154105625052,
+      "cost": 6.047194490848774
+    },
+    {
+      "name": "Claude Sonnet 4.6 (max)",
+      "model": "Claude Sonnet 4.6",
+      "provider": "Anthropic",
+      "effort": "max",
+      "seconds": null,
+      "score": null,
+      "cost": null
+    },
+    {
+      "name": "Gemini 2.0 Flash Thinking exp. (Dec)",
+      "model": "Gemini 2.0 Flash Thinking Experimental (Dec '24)",
+      "provider": "Google",
+      "effort": "—",
+      "seconds": null,
+      "score": null,
+      "cost": null
+    },
+    {
+      "name": "GPT-6 Astra (high)",
+      "model": "GPT-6 Astra",
+      "provider": "OpenAI",
+      "effort": "high",
+      "seconds": 472.70412268547545,
+      "score": 54.900343373011,
+      "cost": 3.4493193675757365
+    },
+    {
+      "name": "GPT-5 nano (high)",
+      "model": "GPT-5 nano",
+      "provider": "OpenAI",
+      "effort": "high",
+      "seconds": null,
+      "score": null,
+      "cost": null
+    },
+    {
+      "name": "GPT-4o Realtime (Dec)",
+      "model": "GPT-4o Realtime (Dec '24)",
+      "provider": "OpenAI",
+      "effort": "—",
+      "seconds": null,
+      "score": null,
+      "cost": null
+    },
+    {
+      "name": "GPT-5.5 Pro (xhigh)",
+      "model": "GPT-5.5 Pro",
+      "provider": "OpenAI",
+      "effort": "xhigh",
+      "seconds": null,
+      "score": null,
+      "cost": null
+    },
+    {
+      "name": "GPT-5.5 Instant (May 2026)",
+      "model": "GPT-5.5 Instant (May 2026)",
+      "provider": "OpenAI",
+      "effort": "—",
+      "seconds": null,
+      "score": null,
+      "cost": null
+    },
+    {
+      "name": "GPT-6.1 Sol (low)",
+      "model": "GPT-6.1 Sol",
+      "provider": "OpenAI",
+      "effort": "low",
+      "seconds": 128.6211014072924,
+      "score": 34.8029244314559,
+      "cost": 0.17311726456810117
+    },
+    {
+      "name": "o1-pro",
+      "model": "o1-pro",
+      "provider": "OpenAI",
+      "effort": "—",
+      "seconds": null,
+      "score": null,
+      "cost": null
+    },
+    {
+      "name": "GPT-6.1 Terra (xhigh)",
+      "model": "GPT-6.1 Terra",
+      "provider": "OpenAI",
+      "effort": "xhigh",
+      "seconds": 411.71571615797836,
+      "score": 45.250051789066,
+      "cost": 0.40068900166662513
+    },
+    {
+      "name": "GPT-6 Astra (medium)",
+      "model": "GPT-6 Astra",
+      "provider": "OpenAI",
+      "effort": "medium",
+      "seconds": 363.9641543843878,
+      "score": 51.7063545379264,
+      "cost": 2.995046571854212
+    },
+    {
+      "name": "GPT-4o (May)",
+      "model": "GPT-4o (May '24)",
+      "provider": "OpenAI",
+      "effort": "—",
+      "seconds": null,
+      "score": null,
+      "cost": null
+    },
+    {
+      "name": "Claude Opus 4.7 (max)",
+      "model": "Claude Opus 4.7",
+      "provider": "Anthropic",
+      "effort": "max",
+      "seconds": null,
+      "score": null,
+      "cost": null
+    },
+    {
+      "name": "GPT-6.1 Terra (high)",
+      "model": "GPT-6.1 Terra",
+      "provider": "OpenAI",
+      "effort": "high",
+      "seconds": 263.95927002967215,
+      "score": 42.5354609722664,
+      "cost": 0.2592796466169722
+    },
+    {
+      "name": "Claude Opus 5.5 (medium)",
+      "model": "Claude Opus 5.5",
+      "provider": "Anthropic",
+      "effort": "medium",
+      "seconds": 414.56434546906974,
+      "score": 48.2586075465741,
+      "cost": 2.4510894376611723
+    },
+    {
+      "name": "GPT-5 (ChatGPT)",
+      "model": "GPT-5 (ChatGPT)",
+      "provider": "OpenAI",
+      "effort": "—",
+      "seconds": null,
+      "score": null,
+      "cost": null
+    },
+    {
+      "name": "Gemini 3.7 Flash (medium)",
+      "model": "Gemini 3.7 Flash",
+      "provider": "Google",
+      "effort": "medium",
+      "seconds": null,
+      "score": null,
+      "cost": null
+    },
+    {
+      "name": "Claude Sonnet 5 (medium)",
+      "model": "Claude Sonnet 5",
+      "provider": "Anthropic",
+      "effort": "medium",
+      "seconds": null,
+      "score": null,
+      "cost": null
+    },
+    {
+      "name": "gpt-oss-120b (high)",
+      "model": "gpt-oss-120b",
+      "provider": "OpenAI",
+      "effort": "high",
+      "seconds": 367.5158417242753,
+      "score": 3.81981165137417,
+      "cost": 0.34534207651823257
+    },
+    {
+      "name": "Gemini 4 Hydrogen (medium)",
+      "model": "Gemini 4 Hydrogen",
+      "provider": "Google",
+      "effort": "medium",
+      "seconds": 203.43985863482098,
+      "score": 41.1319465982478,
+      "cost": 0.7979866055252406
+    },
+    {
+      "name": "Claude Sonnet 4.6 (non-reasoning, low)",
+      "model": "Claude Sonnet 4.6",
+      "provider": "Anthropic",
+      "effort": "low",
+      "seconds": null,
+      "score": null,
+      "cost": null
+    },
+    {
+      "name": "Claude 4.1 Opus (non-reasoning)",
+      "model": "Claude 4.1 Opus",
+      "provider": "Anthropic",
+      "effort": "off",
+      "seconds": null,
+      "score": null,
+      "cost": null
+    },
+    {
+      "name": "Claude Opus 5.5 (high)",
+      "model": "Claude Opus 5.5",
+      "provider": "Anthropic",
+      "effort": "high",
+      "seconds": 550.1559641294294,
+      "score": 51.7854907722244,
+      "cost": 3.4646622820973185
+    },
+    {
+      "name": "Gemini 2.5 Flash-Lite",
+      "model": "Gemini 2.5 Flash-Lite",
+      "provider": "Google",
+      "effort": "—",
+      "seconds": null,
+      "score": null,
+      "cost": null
+    },
+    {
+      "name": "Gemini 3.8 Flash (low)",
+      "model": "Gemini 3.8 Flash",
+      "provider": "Google",
+      "effort": "low",
+      "seconds": null,
+      "score": 22.497797187349,
+      "cost": null
+    },
+    {
+      "name": "GPT-5.1 Codex mini (high)",
+      "model": "GPT-5.1 Codex mini",
+      "provider": "OpenAI",
+      "effort": "high",
+      "seconds": null,
+      "score": null,
+      "cost": null
+    },
+    {
+      "name": "Claude Fable 5.2 (high)",
+      "model": "Claude Fable 5.2",
+      "provider": "Anthropic",
+      "effort": "high",
+      "seconds": 920.4451404799386,
+      "score": 61.8723835945334,
+      "cost": 9.078414777860381
+    },
+    {
+      "name": "Gemini 2.0 Flash (exp)",
+      "model": "Gemini 2.0 Flash (experimental)",
+      "provider": "Google",
+      "effort": "—",
+      "seconds": null,
+      "score": null,
+      "cost": null
+    },
+    {
+      "name": "GPT-6.2 Astra (high)",
+      "model": "GPT-6.2 Astra",
+      "provider": "OpenAI",
+      "effort": "high",
+      "seconds": 476.0394328860118,
+      "score": 60.2902482358449,
+      "cost": 2.073874957362806
+    },
+    {
+      "name": "Gemma 4 12B",
+      "model": "Gemma 4 12B",
+      "provider": "Google",
+      "effort": "—",
+      "seconds": null,
+      "score": null,
+      "cost": null
+    },
+    {
+      "name": "Claude Opus 5 (medium)",
+      "model": "Claude Opus 5",
+      "provider": "Anthropic",
+      "effort": "medium",
+      "seconds": null,
+      "score": null,
+      "cost": null
+    }
+  ]
+}
