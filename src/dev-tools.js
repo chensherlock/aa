@@ -1,5 +1,15 @@
 // Only included in the development page. Export a clean app, never the live rendered DOM.
 document.addEventListener('DOMContentLoaded',()=>{
+ function connect(){
+  const socket=new WebSocket('ws://'+location.host+'/live')
+  socket.onmessage=event=>{
+   const update=JSON.parse(event.data)
+   if(update.reload)location.reload()
+   else document.querySelector('style').textContent=update.css
+  }
+  socket.onclose=()=>setTimeout(connect,1500)
+ }
+ connect()
  const refresh=document.getElementById('refresh')
  const save=document.getElementById('exportHtml')
  refresh.onclick=async()=>{

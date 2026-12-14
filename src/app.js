@@ -97,7 +97,7 @@ function startDrift(dx,dy){
   prev=now
   const decay=Math.exp(-dt/125)
   dx*=decay;dy*=decay
-  if(Math.hypot(dx,dy)<.00008||!spatial){drift=0;if(spatial&&pinned.size)draw();return}
+  if(Math.hypot(dx,dy)<.00008||!spatial){drift=0;if(spatial&&(selected||pinned.size))draw();return}
   yaw+=dx*dt
   pitch=Math.min(1.48,Math.max(.03,pitch+dy*dt))
   draw()
@@ -273,10 +273,7 @@ function showComparison(preview=null){
  if(preview&&spatial)addGuides(preview)
  if(!motion&&!drift&&!drag){
   // Keep large comparisons legible and reveal all levels for the hovered model.
-  let labeled=[...members]
-  if(members.size>20){
-   labeled=preview?groups.get(keyOf(preview))||[]:[...groups.values()].map(g=>g.reduce((a,b)=>a.score>b.score?a:b))
-  }
+  const labeled=members.size>20?[...groups.values()].flatMap(g=>g.includes(preview)?g:[highestScore(g)]):[...members]
   effortLabels(labeled,preview,colorFor)
  }
  return true
@@ -353,24 +350,41 @@ function clearHighlight(restore=true){
   el.removeAttribute('data-muted')
  })
  for(const track of chart.querySelectorAll('.track[style]'))track.removeAttribute('style')
- if(restore!==false)showComparison()
+ if(restore!==false)restoreLabels()
+}
+function highestScore(group){
+ return group.reduce((a,b)=>a.score>=b.score?a:b)
+}
+function restoreLabels(){
+ if(!selected)return showComparison()
+ if(!points.length||motion||drift||drag)return
+ chart.insertAdjacentHTML('beforeend','<g class="hover" pointer-events="none"></g>')
+ effortLabels(points,selected,colors[selected.provider])
 }
 function effortLabels(group,active,color,full=false,numbered=false){
  const layer=chart.querySelector('.hover')
+ const named=new Map()
+ if(!full&&!numbered){
+  for(const n of group){
+   const key=keyOf(n),prev=named.get(key)
+   if(!prev||n===active||(prev!==active&&n.score>prev.score))named.set(key,n)
+  }
+ }
  const labels=group.map((n,index)=>{
   const t=document.createElementNS(chart.namespaceURI,'text')
   const level=n.effort==='—'?'未標示':n.effort
-  t.textContent=numbered?String(index+1):full?n.model+' · '+level:level+(spatial?' · '+minutes(n):'')
+  const showName=named.get(keyOf(n))===n
+  const detail=showName&&n.effort==='—'?n.model:(showName?n.model+' · ':'')+level
+  t.textContent=numbered?String(index+1):full?n.model+' · '+level:detail+(spatial?' · '+minutes(n):'')
   t.setAttribute('font-size',full&&plot.clientWidth<640?'11':'12')
   t.setAttribute('font-weight',n===active?'700':'600')
   t.setAttribute('stroke','none')
   t.setAttribute('fill',typeof color==='function'?color(n):color)
   layer.append(t)
-  return {n,t}
+  return {n,t,showName}
  })
  const boxes=group.map(n=>[n.x-12,n.y-12,n.x+12,n.y+12])
- const cue=chart.querySelector('.direction-cue')
- if(cue){
+ for(const cue of chart.querySelectorAll('.direction-cue')){
   const r=cue.getBBox()
   boxes.push([r.x-6,r.y-5,r.x+r.width+6,r.y+r.height+5])
  }
@@ -393,7 +407,7 @@ function effortLabels(group,active,color,full=false,numbered=false){
  const clamp=(v,min,max)=>Math.max(min,Math.min(max,v))
  // Place wide labels first, then look for the shortest unobstructed leader.
  for(const entry of labels)entry.width=Math.ceil(entry.t.getComputedTextLength())+14
- for(const {n,t,width} of labels.sort((a,b)=>b.width-a.width)){
+ for(const {n,t,width} of labels.sort((a,b)=>Number(b.showName)-Number(a.showName)||b.width-a.width)){
   let best,score=Infinity
   for(let y=14;y<=bottom-11;y+=6){
    if(Math.abs(y-n.y)>score+12)continue
@@ -458,7 +472,8 @@ function highlightFrontier(line,group){
   key.append(item)
  })
  if(window.innerWidth<=1050)$('article').after(key)
- else layout.matches(':fullscreen,.window-full')?layout.append(key):layout.after(key)
+ else if(layout.matches(':fullscreen,.window-full'))layout.append(key)
+ else layout.after(key)
 }
 function highlight(m){
  clearHighlight(false)
@@ -599,24 +614,32 @@ function renderFrontier(group,reverse){
 }
 
 // Only the direction is meaningful. The tint is continuous, with no score threshold.
-function idealCorner(L,T,R,B,boxes){
+function chartCorners(L,T,R,B,boxes){
  const compact=R-L<460
  const size=compact?18:24
- const width=compact?117:143
- const x=L+(compact?10:17),y=T+(compact?10:15)
- const free=!boxes.some(([x1,y1,x2,y2])=>x1<x+width+5&&x2>x-6&&y1<y+size+6&&y2>y-6)
- const wash=`<defs><radialGradient id="ideal-wash" cx="0" cy="0" r=".67">
-  <stop stop-color="#95e7c1" stop-opacity=".58"/>
-  <stop offset=".5" stop-color="#bdf3da" stop-opacity=".32"/>
-  <stop offset="1" stop-color="#cdf6e4" stop-opacity="0"/>
- </radialGradient></defs>
- <rect x="${L}" y="${T}" width="${R-L}" height="${B-T}" fill="url(#ideal-wash)" pointer-events="none"/>`
- if(!free)return wash
- boxes.push([x-6,y-6,x+width+5,y+size+6])
- return wash+`<g class="direction-cue" pointer-events="none" fill="#076848">
-  <path d="M${x+size} ${y+size}L${x} ${y}h${size*.7}M${x} ${y}v${size*.7}" fill="none" stroke="#09865c" stroke-width="${compact?2.4:3}" stroke-linecap="round" stroke-linejoin="round"/>
-  <text x="${x+size+10}" y="${y+size/2+5}" font-size="${compact?12:14}" font-weight="bold">越靠左上越好</text>
- </g>`
+ const dx=compact?10:17,dy=compact?10:15
+ function corner(worst){
+  const id=worst?'worst-wash':'ideal-wash'
+  const colors=worst?['#ff9b9b','#ffcaca','#ffe0e0']:['#95e7c1','#bdf3da','#cdf6e4']
+  const center=worst?1:0
+  const wash=`<defs><radialGradient id="${id}" cx="${center}" cy="${center}" r=".67">
+   <stop stop-color="${colors[0]}" stop-opacity=".58"/>
+   <stop offset=".5" stop-color="${colors[1]}" stop-opacity=".32"/>
+   <stop offset="1" stop-color="${colors[2]}" stop-opacity="0"/>
+  </radialGradient></defs>
+  <rect x="${L}" y="${T}" width="${R-L}" height="${B-T}" fill="url(#${id})" pointer-events="none"/>`
+  const width=size+10+(worst?42:34)
+  const x=worst?R-dx-width:L+dx,y=worst?B-dy-size:T+dy
+  if(boxes.some(([x1,y1,x2,y2])=>x1<x+width+6&&x2>x-6&&y1<y+size+6&&y2>y-6))return wash
+  boxes.push([x-6,y-6,x+width+6,y+size+6])
+  const tipX=worst?x+width:x,tipY=worst?y+size:y
+  const d=worst?-size:size
+  return wash+`<g class="direction-cue" pointer-events="none" fill="${worst?'#a12329':'#076848'}">
+   <path d="M${tipX+d} ${tipY+d}L${tipX} ${tipY}h${d*.7}M${tipX} ${tipY}v${d*.7}" fill="none" stroke="${worst?'#cf333a':'#09865c'}" stroke-width="${compact?2.4:3}" stroke-linecap="round" stroke-linejoin="round"/>
+   <text x="${tipX+d+(worst?-10:10)}" text-anchor="${worst?'end':'start'}" y="${y+size/2+5}" font-size="${compact?12:14}" font-weight="bold">${worst?'Worst':'Best'}</text>
+  </g>`
+ }
+ return corner(false)+corner(true)
 }
 function draw(){
  clearHighlight(false)
@@ -670,12 +693,12 @@ function draw(){
  out+=`<g data-id="${points.indexOf(m)}" style="cursor:pointer"><circle cx="${m.x}" cy="${m.y}" r="${m===selected?12:8}" fill="${color}" opacity=".14"/><circle cx="${m.x}" cy="${m.y}" r="5.6" fill="${color}" stroke="white" stroke-width="1.4"/></g>`
  }
  const boxes=points.map(m=>[m.x-9,m.y-9,m.x+9,m.y+9])
- if(!spatial&&points.length)out=idealCorner(L,T,R,B,boxes)+out
+ if(!spatial&&points.length)out=chartCorners(L,T,R,B,boxes)+out
  const priority=[...new Set([...brands.map(k=>points.filter(m=>m.provider===k).sort((a,b)=>b.score-a.score)[0]),...frontier.slice().reverse(),...points])].filter(Boolean)
  let num=0
- for(const m of spatial?[]:priority){
+ for(const m of spatial||selected?[]:priority){
  if(num>=Math.max(3,Math.floor(w/96))&&points.length>8)break
- const str=selected?m.effort:label(m)+(m.effort==='—'?'':' · '+m.effort)
+ const str=label(m)+(m.effort==='—'?'':' · '+m.effort)
  const width=str.length*6.3+6
  for(const [dx,dy] of [[12,-12],[-width-12,-12],[12,19],[-width-12,19],[-width/2,-18],[-width/2,27],[23,-31],[-width-23,-31],[23,38],[-width-23,38],[-width/2,-55],[-width+30,-64],[-width-15,-55],[-width/2,15-m.y],[-width,15-m.y]]){
  let x=m.x+dx,y=m.y+dy
@@ -713,9 +736,15 @@ function draw(){
  }
  chart.querySelectorAll('[data-id]').forEach(g=>{
  const m=points[g.dataset.id]
- g.onmouseenter=()=>{if(!drag&&!motion&&!drift){highlight(m);revealRanking(m)}};g.onmouseleave=clearHighlight;g.onclick=e=>{if(!moved)e.shiftKey&&!selected?togglePin(m):pick(m)}
+ g.onmouseenter=()=>{if(!drag&&!motion&&!drift){highlight(m);revealRanking(m)}}
+ g.onmouseleave=clearHighlight
+ g.onclick=e=>{
+  if(moved)return
+  if(e.shiftKey&&!selected)togglePin(m)
+  else pick(m)
+ }
  })
- showComparison()
+ restoreLabels()
 }
 trails.onchange=draw
 $('#front').onchange=$('#reverse').onchange=draw
@@ -924,7 +953,7 @@ function endDrag(e){
  if(drag?.id!==e.pointerId)return
  if(moved&&!drag.pan&&e.type==='pointerup'&&e.timeStamp-drag.at<85)startDrift(drag.vx,drag.vy)
  drag=null
- if(moved&&!drift&&pinned.size)draw()
+ if(moved&&!drift&&(selected||pinned.size))draw()
 }
 window.addEventListener('pointerup',endDrag)
 window.addEventListener('pointercancel',endDrag)
@@ -1109,8 +1138,6 @@ function stamp(at){
 }
 let currentStamp=snapshotAt
 stamp(currentStamp)
-const desktop=typeof window.refreshAtlasSnapshot==='function'
-const localPage=location.protocol==='file:'
 const snapshotFile=$('#snapshotFile')
 function showStatus(message){
  statusBox.hidden=false

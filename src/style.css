@@ -155,3 +155,26 @@ article>.axis span{margin-left:6px}
 #idealDirections span:first-child{color:#076c4a;background:#e7f9f0;padding:4px 9px;border-radius:14px}
 #idealDirections svg{width:18px;height:18px;color:#058454}
 @media(max-width:600px){#idealDirections{font-size:11px;gap:2px 6px;margin:2px 1px 6px}#idealDirections span{gap:1px}#idealDirections svg{width:15px;height:15px}#idealDirections span:first-child{padding:3px 5px}}
+
+/* Give the plot the remaining viewport height and keep the ranking aligned. */
+nav{height:50px}
+.intro{margin:12px 0}
+h1{font-size:24px}
+em{font-size:20px}
+.intro p{margin-top:3px;font-size:13px}
+.filters{margin-bottom:12px}
+.bar{height:52px}
+center{margin-bottom:8px}
+footer{padding-block:10px}
+.layout{--height:max(540px,100dvh - 194px)}
+@media(max-width:1050px){
+ .layout{--height:max(550px,78dvh)}
+}
+@media(max-width:720px){
+ .intro{margin:10px 0}
+ .snapshot{margin-top:6px}
+ .filters{margin-bottom:10px}
+ article .bar{padding-block:8px}
+ .layout:not(.big){--height:max(530px,76dvh)}
+ .spatial .layout:not(.big){--height:max(600px,82dvh)}
+}

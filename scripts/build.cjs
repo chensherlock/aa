@@ -1,6 +1,5 @@
 const fs = require('node:fs')
 const path = require('node:path')
-const esbuild = require('esbuild')
 
 const validateSnapshot = require('../src/validate.cjs')
 const snapshotFilename = require('../src/filename.cjs')
@@ -18,14 +17,13 @@ async function render({dev=false, snapshot=loadSnapshot()}={}) {
   const logos = Object.fromEntries(['OpenAI','Anthropic','Google'].map(name => [
     name, 'data:image/svg+xml;base64,' + fs.readFileSync(source(name.toLowerCase()+'.svg')).toString('base64')
   ]))
-  const graphics = await esbuild.build({
-    entryPoints: [source('graphics.js')], bundle:true, minify:true,
-    legalComments:'inline', write:false, platform:'browser'
+  const graphics = await Bun.build({
+    entrypoints: [source('graphics.js')], minify:true, target:'browser', format:'iife'
   })
   const fields = {
     STYLE: read('style.css'),
     DATA: inline(snapshot),
-    GRAPHICS: script(graphics.outputFiles[0].text),
+    GRAPHICS: script(await graphics.outputs[0].text()),
     LOGOS: inline(logos),
     APP: script(read('validate.cjs')+'\n'+read('app.js')),
     DEVELOPMENT: dev ? '<script>'+script(read('filename.cjs')+'\n'+read('dev-tools.js'))+'</script>' : '',

@@ -25,4 +25,7 @@ async function fetchModels(){
   })))
  }finally{await browser.close()}
 }
-module.exports=fetchModels
+fetchModels().then(models=>process.stdout.write(JSON.stringify(models))).catch(error=>{
+ console.error(error)
+ process.exitCode=1
+})
